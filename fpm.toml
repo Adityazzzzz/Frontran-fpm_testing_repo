@@ -1,0 +1,7 @@
+name = "test_min_version"
+version = "0.1.0"
+license = "license"
+author = "Aditya Singh"
+maintainer = "adityasinghrajawat2004@gmail.com"
+copyright = "Copyright 2026, Aditya Singh"
+minimal-version = "99.0.0"  
